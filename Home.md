@@ -12,7 +12,8 @@ If you clone the repository you will find 2 projects in the solution:
 * ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models. **Admin Username: admin, Password: qwe123**
 
 ### Usage
-* Razor views
+* [Creating an instance of a model](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Creating-an-instance-of-a-Model)
+* [Razor views](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Razor-Views)
 * WebApi Controllers
 * Surface Controllers
 * Hijacked Route Controller
