@@ -6,6 +6,11 @@ The models will attempt to strongly type properties wherever possible and suppor
 
 The models are generated using T4 templates, but do not require a Visual Studio plugin. Simply install the Package, save any Content Type and the C# files will be created. 
 
+### Demo
+If you clone the repository you will find 2 projects in the solution:
+* ConcreteContentTypes.Core - All concrete functionality is contained in this project
+* ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models. **Admin Username: admin, Password: qwe123**
+
 ### Usage
 * Razor views
 * WebApi Controllers
