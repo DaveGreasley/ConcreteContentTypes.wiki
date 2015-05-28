@@ -18,5 +18,12 @@ If you clone the repository you will find 2 projects in the solution:
 * Surface Controllers
 * Hijacked Route Controller
 
+### Info
+* Grid Content
+* Multi Node Tree Picker
+* Content Picker
+* Children
+* [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
+
 ### Extending
 * PropertyTypeCSharpWriters
