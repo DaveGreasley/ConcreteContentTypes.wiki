@@ -13,4 +13,4 @@ A constructor that takes an integer Id of a content item. This will find the IPu
 A constructor that takes an IPublishedContent object. The passed object will be used to populate the Model.
 
 
-**Please note: the 2nd and 3rd constructors require valid input. You cannot give the ID of or IPublishedContent object that is a BlogPost to a HomePage model. This will not produce any useful results!**
+**Please note: the 2nd and 3rd constructors require valid input. You cannot pass the contentId of or an IPublishedContent object that is a BlogPost to a HomePage model. This will not produce any useful results!**
