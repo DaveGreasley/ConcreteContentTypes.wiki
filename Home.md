@@ -6,10 +6,11 @@ The models will attempt to strongly type properties wherever possible and suppor
 
 The models are generated using T4 templates, but do not require a Visual Studio plugin. Simply install the Package, save any Content Type and the C# files will be created. 
 
-The following pages will break down the functionality and usages of the models and explain the thinking behind their design:
+### Usage
+* Razor views
+* WebApi Controllers
+* Surface Controllers
+* Hijacked Route Controller
 
-* Create - Using the models for content creation
-* Read - Using the models to display content
-* Update - Using the models to update content
-* Delete - Using the models to delete content
-
+### Extending
+* PropertyTypeCSharpWriters
