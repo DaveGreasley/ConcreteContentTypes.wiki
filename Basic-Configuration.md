@@ -20,7 +20,7 @@ The file has 2 sections, ConcreteContentTypesSettings and ConcreteContentTypeCSh
 * **CSharpOutputFolder:** This is the folder where C# files will be created. This is relative to web site root.
 * **Namespace:** This is the namespace that the generated models will be placed in.
 
-These are the main properties that need setting correctly before use. Everything else is optional.
+These are the main properties that need setting correctly before use. Everything else can be ignored to start with.
 
 ***
 
