@@ -14,6 +14,7 @@ If you clone the repository you will find 2 projects in the solution:
 
 ### Getting started
 * [Installation](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation)
+* [Basic Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration)
 * [Generating models](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Generating-Models)
 
 ### Usage
@@ -24,7 +25,6 @@ If you clone the repository you will find 2 projects in the solution:
 * [Hijacked Route Controller](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Hijacked-Route-Controller)
 
 ### Info
-* [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
 * [Basic Property Types](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Property-Types)
 * [Grid Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Grid-Content)
 * [Multi Node Tree Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Multi-Node-Tree-Picker)
@@ -33,4 +33,5 @@ If you clone the repository you will find 2 projects in the solution:
 * [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
 
 ### Extending
+* [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
 * PropertyTypeCSharpWriters
