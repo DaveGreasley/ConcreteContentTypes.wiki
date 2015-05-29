@@ -15,10 +15,10 @@ The file has 2 sections, ConcreteContentTypesSettings and ConcreteContentTypeCSh
 			AssemblyOutputFolder="bin" />
 
 
-**Enabled:** This property is the on / off switch for Concrete. Set this to disabled in order to stop anything Concrete does from happening.
-**GenerateOnContentTypeSave:** Determines if Concrete should hooking into the Save event for Content Types and regenerate models automatically when you save / create them.
-**CSharpOutputFolder:** This is the folder where C# files will be created. This is relative to web site root.
-**Namespace:** This is the namespace that the generated models will be placed in.
+* **Enabled:** This property is the on / off switch for Concrete. Set this to disabled in order to stop anything Concrete does from happening.
+* **GenerateOnContentTypeSave:** Determines if Concrete should hooking into the Save event for Content Types and regenerate models automatically when you save / create them.
+* **CSharpOutputFolder:** This is the folder where C# files will be created. This is relative to web site root.
+* **Namespace:** This is the namespace that the generated models will be placed in.
 
 These are the main properties that need setting correctly before use. Everything else is optional.
 
