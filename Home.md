@@ -9,7 +9,12 @@ The models are generated using T4 templates, but do not require a Visual Studio 
 ### Demo
 If you clone the repository you will find 2 projects in the solution:
 * ConcreteContentTypes.Core - All concrete functionality is contained in this project
-* ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models. **Admin Username: admin, Password: qwe123**
+* ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models.   
+**Admin Username: admin, Password: qwe123**
+
+### Getting started
+* [Installation](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation)
+* [Generating models](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Generating-Models)
 
 ### Usage
 * [Creating an instance of a model](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Creating-an-instance-of-a-Model)
