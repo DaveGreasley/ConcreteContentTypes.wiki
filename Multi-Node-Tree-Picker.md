@@ -32,7 +32,7 @@ This will create a property of type IPublishedContent, as we cannot determine th
 * Allowed Items of Type: undefined or Multiple Content types
 * Maximum number of items: >1 or not specified
 
-This will create a property of type List<IPublishedContent> as we cannot determine the Concrete type and there may be more than one node selected. This property will default to an empty list of nothing is selected so you will never get a null reference exception. 
+This will create a property of type List\<IPublishedContent\> as we cannot determine the Concrete type and there may be more than one node selected. This property will default to an empty list of nothing is selected so you will never get a null reference exception. 
 
 		private List<IPublishedContent> _multipleNodes = null;
 		public List<IPublishedContent> MultipleNodes
