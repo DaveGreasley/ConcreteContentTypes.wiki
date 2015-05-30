@@ -4,7 +4,7 @@ All model classes are declared as Partial and as such allow you to add to them w
 	{
 	}
 
-*Note:* Do not edit the generated files themselves! Any changes will be overwritten next time the models are regenerated.
+*Note: Do not edit the generated files themselves! Any changes will be overwritten next time the models are regenerated.*
 
 Additional attributes can be added to the existing properties on the generated classes by creating a meta data class like so:
 
