@@ -28,6 +28,7 @@ If you clone the repository you will find 2 projects in the solution:
 
 ### Info
 * [Basic Property Types](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Property-Types)
+* [Model validation and Meta data](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Model-Validation-and-Meta-Data)
 * [Grid Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Grid-Content)
 * [Multi Node Tree Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Multi-Node-Tree-Picker)
 * [Content Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Content-Picker)
