@@ -9,7 +9,7 @@ Definition of MNTP:
 
 This will create a property of type IPublishedContent, as we cannot determine the Concrete type required but we know there can only ever be one of them. If a value hasn't been specified for the property this will return null.
 
-private IPublishedContent _linkedPage = null;
+		private IPublishedContent _linkedPage = null;
 		public IPublishedContent LinkedPage
 		{
 			get 
