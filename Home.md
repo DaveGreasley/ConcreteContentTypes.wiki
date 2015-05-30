@@ -37,6 +37,7 @@ If you clone the repository you will find 2 projects in the solution:
 * [Children](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Children)
 * [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
 
-### Extending Concrete
+### Inner workings and Extending Concrete
 * [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
-* PropertyTypeCSharpWriters
+* Adding new property editors to Concrete
+* Changing how concrete writes a property editor.
