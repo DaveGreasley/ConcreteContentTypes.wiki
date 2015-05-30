@@ -10,7 +10,7 @@ These basically just call the associated methods on the Umbraco [Content service
 
 If the object you call these on represents an existing content item then that content item will be updated. If the object is a new object you can have created then these methods will create the content object in the database for you. 
 
-In order for creation to work you must have set at least the Name and ParentId properties. If you haven't an InvalidOperationException will be thrown. 
+_In order for creation to work you must have set at least the Name and ParentId properties. If you haven't an InvalidOperationException will be thrown._
 
 ### Deleting
 All models have a Delete method which calls the Delete method on the Umbraco Content serivce:
