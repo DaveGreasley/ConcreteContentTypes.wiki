@@ -9,7 +9,7 @@ There are 2 methods provided for saving content:
 
 These basically just call the associated methods on the Umbraco [Content service](https://our.umbraco.org/documentation/Reference/Management-v6/Services/ContentService). 
 
-If the object you call these on represents an existing content item then that content item will be updated. If the object is a new object you can have created then these methods will create the content object in the database for you. 
+If the object you call these on represents an existing content item then that content item will be updated. If the object is a new object you can have created then these methods will create the content item in the database for you. 
 
 _In order for creation to work you must have set at least the Name and ParentId properties. If you haven't an InvalidOperationException will be thrown._
 
