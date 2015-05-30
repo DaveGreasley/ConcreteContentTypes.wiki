@@ -17,7 +17,7 @@ All models have a Delete method which calls the Delete method on the Umbraco Con
 
 * public void Delete(int userId = 0)
 
-#### Creation Example
+### Creation Example
 In the sandbox project in the repository I have created an example of using Concrete to create Blog Comments. 
 
 **BlogPost.cshtml**
