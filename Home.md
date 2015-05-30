@@ -29,12 +29,13 @@ If you clone the repository you will find 2 projects in the solution:
 ### Info
 * [Basic Property Types](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Property-Types)
 * [Model validation and Meta data](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Model-Validation-and-Meta-Data)
+* [Extending the Models](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Extending-the-Models)
 * [Grid Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Grid-Content)
 * [Multi Node Tree Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Multi-Node-Tree-Picker)
 * [Content Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Content-Picker)
 * [Children](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Children)
 * [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
 
-### Extending
+### Extending Concrete
 * [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
 * PropertyTypeCSharpWriters
