@@ -4,7 +4,7 @@ All Concrete models are aware of how to persist changes to them and are capable 
 There are 2 methods provided for saving content:
 
 * public void Save(int userId = 0, bool raiseEvents = true)
-* public Attempt<Umbraco.Core.Publishing.PublishStatus> SaveAndPublishWithStatus(int userId = 0, bool raiseEvents = true)
+* public Attempt\<Umbraco.Core.Publishing.PublishStatus\> SaveAndPublishWithStatus(int userId = 0, bool raiseEvents = true)
 
 These basically just call the associated methods on the Umbraco [Content service](https://our.umbraco.org/documentation/Reference/Management-v6/Services/ContentService). 
 
