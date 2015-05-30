@@ -3,8 +3,8 @@ All Concrete models are aware of how to persist changes to them and are capable 
 ### Creating and Updating
 There are 2 methods provided for saving content:
 
-* public void Save(int userId = 0, bool raiseEvents = true)
-* public Attempt\<Umbraco.Core.Publishing.PublishStatus\> SaveAndPublishWithStatus(int userId = 0, bool raiseEvents = true)
+	public void Save(int userId = 0, bool raiseEvents = true)
+	public Attempt\<Umbraco.Core.Publishing.PublishStatus\> SaveAndPublishWithStatus(int userId = 0, bool raiseEvents = true)
 
 These basically just call the associated methods on the Umbraco [Content service](https://our.umbraco.org/documentation/Reference/Management-v6/Services/ContentService). 
 
@@ -15,7 +15,7 @@ _In order for creation to work you must have set at least the Name and ParentId 
 ### Deleting
 All models have a Delete method which calls the Delete method on the Umbraco Content serivce:
 
-* public void Delete(int userId = 0)
+	public void Delete(int userId = 0)
 
 ### Creation Example
 In the sandbox project in the repository I have created an example of using Concrete to create Blog Comments. 
