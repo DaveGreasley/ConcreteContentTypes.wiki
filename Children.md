@@ -1,4 +1,4 @@
-All Concrete Models have a Children property which is an IEnumerable<IPublishedContent> by default. If there are no children this will just return an empty List<IPublishedContent>, which means you will never get a null reference exception using the property.
+All Concrete Models have a Children property which is an IEnumerable\<IPublishedContent\> by default. If there are no children this will just return an empty List<IPublishedContent>, which means you will never get a null reference exception using the property.
 
 However, if you have only specified 1 'Allowed child node types' for a given Content Type then Concrete will work out that the children property should be typed to the allowed type.
 
