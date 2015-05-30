@@ -12,7 +12,7 @@ Please read the Getting Started section below, specifically the [Basic Configura
 If you clone the repository you will find 2 projects in the solution:
 * ConcreteContentTypes.Core - All concrete functionality is contained in this project
 * ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models.   
-**Admin Username: admin, Password: qwe123**
+**Admin Username: admin, Password: password**
 
 ### Getting started
 * [Installation](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation)
