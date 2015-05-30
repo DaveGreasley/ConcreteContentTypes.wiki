@@ -22,7 +22,7 @@ Additional attributes can be added to the existing properties on the generated c
 		public string Comment { get; set; } 
 	}
 
-You need to create a partial class and add a MetadataType attribute to it with a type property pointing to a meta data class.
+You need to create a partial class and add a MetadataType attribute, from the System.ComponentModel.DataAnnotations namespace, to it with a type property pointing to a meta data class.
 
 You need to specify the properties in the meta data class with the same access modifier (Public), type (string) and name (FullName) as the existing property. You can then add additional attributes in the properties in the meta data class and these will be applied to original model class. 
 
