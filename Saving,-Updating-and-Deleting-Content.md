@@ -21,14 +21,14 @@ All models have a Delete method which calls the Delete method on the Umbraco Con
 ### Creation Example
 In the sandbox project in the repository I have created an example of using Concrete to create Blog Comments. 
 
-**BlogPost.cshtml**
+**BlogPost.cshtml**   
 The BlogPost view includes a partial view containing a form for creating comments:
 
 	@Html.Partial("BlogSubmitComment", new BlogComment() { ParentId = Model.Id })
 
 Here we pass in a model of a new BlogComment, setting the ParentId property of the blog post we are on. 
 
-**BlogSubmitComment.cshtml**
+**BlogSubmitComment.cshtml**   
 On the partial view for the form we specify the model as BlogComment. 
 
 I am using an Ajax form (not very well!) to submit the comments to a WebApi controller. We can use the HtmlHelper methods to create our form fields as the model is set a BlogComment. The Mvc unobtrusive validation is enabled in the project so the \[Required\] attributes added to the properties of the BlogComment class by Concrete mean that no additional work to get basic validation on the form is needed. See more about this [here](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Model-Validation-and-Meta-Data). 
@@ -69,7 +69,7 @@ I am using an Ajax form (not very well!) to submit the comments to a WebApi cont
 		Thanks for your comment!
 	</div>
 
-**BlogCommentApiController.cs**
+**BlogCommentApiController.cs**   
 This is the WebApi controller that handles the post from the form. The SubmitBlogComment method handles the post:
 
 		[HttpPost]
