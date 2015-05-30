@@ -82,4 +82,4 @@ This is the WebApi controller that handles the post from the form. The SubmitBlo
 			return result.Success;
 		}
 
-This method has been made very simple by Concrete. It takes a BlogComment object as a input parameter. The ParentId was set previously in the BlogPost view so all we have to do is set the Name and then call SaveAndPublishWithStatus method on the BlogComment. We then simply return the result of the creation to the Client. 
+This method has been made very simple by Concrete. It takes a BlogComment object as an input parameter. The ParentId was set previously in the BlogPost view and the content was set by the user on the form so all we have to do is set the Name and then call SaveAndPublishWithStatus method on the BlogComment. We then simply return the result of the creation to the Client. 
