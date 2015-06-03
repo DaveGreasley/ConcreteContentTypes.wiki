@@ -16,5 +16,5 @@ Also because the ConcreteViewPage inherits from the UmbracoTemplatePage the dyna
 
     @Model - Our Concrete Model
     @Model.Content - The IPublishedContent object for the current page
-    @RenderModel - What used to be @Model, the Umbraco RenderModel class
+    @RenderModel - What used to be @Model
     @CurrentPage - The standard dynamic object from UmbracoTemplatePage
