@@ -8,11 +8,7 @@ The file has 2 sections, ConcreteContentTypesSettings and ConcreteContentTypeCSh
 			Enabled="true"
 			GenerateOnContentTypeSave="true"
 			CSharpOutputFolder="Models"
-			Namespace="ConcreteContentTypes.Sandbox.Models"
-			CreateAssembly="false"
-			AssemblyName="Concrete.dll"
-			AssemblyVersion="1.0.0.0"
-			AssemblyOutputFolder="bin" />
+			Namespace="ConcreteContentTypes.Sandbox.Models" />
 
 
 * **Enabled:** This property is the on / off switch for Concrete. Set this to disabled in order to stop anything Concrete does from happening.
@@ -23,8 +19,3 @@ _Note: the user running the web server must have write access to this folder._
 
 These are the main properties that need setting correctly before use. Everything else can be ignored to start with.
 
-***
-
-The other properties in this section control assembly generation. For some strange reason I decided it would be a good idea if we could compile the generated classes into an assembly as well. I honestly don't know why...
-
-Assembly generation did work when I first wrote it, but has since fallen by the way side as I realised it was pretty useless. I'm not sure if it works, or if anyone would care if did / didn't.
