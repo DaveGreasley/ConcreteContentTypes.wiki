@@ -2,9 +2,9 @@ Once you have [installed](https://github.com/DaveGreasley/ConcreteContentTypes/w
 
 In the Config directory of your Umbraco installation you will find a new config file - ConcreteContentTypes.config.
 
-The file has 2 sections, ConcreteContentTypesSettings and ConcreteContentTypeCSharpWriterSettings. We only need focus on the first section to start with. The second section is more advanced and discussed in [Further Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Further-Configuration). 
+The file has 2 sections, ConcreteSettings and ConcreteCSharpWriterSettings. We only need focus on the first section to start with. The second section is more advanced and discussed in [Further Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Further-Configuration). 
 
-	<ConcreteContentTypesSettings
+	<ConcreteSettings
 			Enabled="true"
 			GenerateOnContentTypeSave="true"
 			CSharpOutputFolder="Models"
@@ -18,4 +18,3 @@ _Note: the user running the web server must have write access to this folder._
 * **Namespace:** This is the namespace that the generated models will be placed in.
 
 These are the main properties that need setting correctly before use. Everything else can be ignored to start with.
-
