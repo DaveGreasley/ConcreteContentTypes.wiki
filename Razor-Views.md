@@ -10,4 +10,4 @@ The ConcreteViewPage inherits itself from the UmbracoTemplatePage which means yo
 
 All Concrete model classes have a property called Content which is the IPublishedContent item they are wrapping which means that Model.Content will still give access to the IPublishedContent object.
 
-Also because the ConcreteViewPage inherits from the UmbracoTemplatePage the dynamic CurrentPage object is still available. This means you can switch to the ConcreteViewPage without having to rewrite the entire template straight away, allowing you to migrate to Concrete at your own pace. 
+Also because the ConcreteViewPage inherits from the UmbracoTemplatePage the dynamic CurrentPage object is still available. This means you can switch to the ConcreteViewPage without having to rewrite the entire template straight away, allowing you to migrate to Concrete gradually. 
