@@ -1,6 +1,6 @@
-ConcreteContentTypes is a package for the Umbraco CMS that will generate a strongly typed model based on Content Types. It will write C# classes for all of your Content Types when you save or create a new Content Type.
+ConcreteContentTypes is a package for the Umbraco CMS that will generate strongly typed models based on Content Types. It will write C# classes when you save or create a new Content Type.
 
-The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel nor do they implement IPublishedContent; they are wrappers around an IPublishedContent object but they are also aware of IContent so as to be able to perform the Create, Update and Delete operations. 
+The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel or PublishedContentModel classes. They are wrappers around an IPublishedContent object but they are also aware of IContent so as to be able to perform the Create, Update and Delete operations. 
 
 The models will attempt to strongly type properties wherever possible and support all standard Umbraco Property Editors. Future updates to the package are planned to include support for other third party property editors. Requests for such updates can be made on the [issue tracker](https://github.com/DaveGreasley/ConcreteContentTypes/issues).
 
@@ -9,9 +9,8 @@ The models are generated using T4 templates, but do not require a Visual Studio 
 Please read the Getting Started section below, specifically the [Basic Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration) page. There isn't much to set up but this will make your life easier!
 
 ### Demo
-If you clone the repository you will find 2 projects in the solution:
-* ConcreteContentTypes.Core - All concrete functionality is contained in this project
-* ConcreteContentTypes.Sandbox - This is a simple Umbraco installation based on the Fanoe starter kit that I have modified to use Concrete models.   
+If you clone the repository you will find the source code and an example site:
+* ConcreteContentTypes.Sandbox - This is a Umbraco 7.2.4 installation based on the Fanoe starter kit that I have modified to use Concrete models.   
 **Admin Username: admin, Password: password**
 
 ### Getting started
