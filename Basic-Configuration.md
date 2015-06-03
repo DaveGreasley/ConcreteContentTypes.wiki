@@ -1,4 +1,4 @@
-Once you have [installed](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation) Concrete you will need to set some basic settings before you can start using it effectively.
+Once you have [installed](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation) Concrete you will need to set some basic settings before you can start using it.
 
 In the Config directory of your Umbraco installation you will find a new config file - ConcreteContentTypes.config.
 
