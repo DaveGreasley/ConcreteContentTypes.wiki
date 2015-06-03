@@ -36,6 +36,9 @@ If you clone the repository you will find the source code and an example site:
 * [Children](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Children)
 * [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
 
+### Supported Third Party Packages
+* [Nested Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Nested-Content)
+
 ### Inner workings and Extending Concrete
 * [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
 * Adding new property editors to Concrete
