@@ -1,10 +1,10 @@
-ConcreteContentTypes is a package for the Umbraco CMS that will generate strongly typed models based on Content Types. It will write C# classes when you save existing or create new Content Types.
+ConcreteContentTypes is a package for the Umbraco CMS that will generate strongly typed models based on Content Types and Media Types.
 
-The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel or PublishedContentModel classes. They are wrappers around an IPublishedContent object but they are also aware of IContent so as to be able to perform the Create, Update and Delete operations. 
+The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel or PublishedContentModel classes, they are simply wrappers around an IPublishedContent.
 
 The models will attempt to strongly type properties wherever possible and support all standard Umbraco Property Editors. Future updates to the package are planned to include support for other third party property editors. Requests for such updates can be made on the [issue tracker](https://github.com/DaveGreasley/ConcreteContentTypes/issues).
 
-The models are generated using T4 templates, but do not require a Visual Studio plugin. Simply install the Package, save any Content Type and the C# files will be created. 
+The models are generated using T4 templates, but do not require a Visual Studio plugin. Simply install the Package, save any Content or Media Type and the C# files will be created. 
 
 Please read the Getting Started section below, specifically the [Basic Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration) page. There isn't much to set up but this will make your life easier!
 
