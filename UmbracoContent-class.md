@@ -1,1 +1,0 @@
-The UmbracoContent class is the base class for all model classes created by Concrete. 
