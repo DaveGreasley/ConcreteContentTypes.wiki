@@ -34,7 +34,7 @@ If you clone the repository you will find the source code and an example site:
 * [Multi Node Tree Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Multi-Node-Tree-Picker)
 * [Content Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Content-Picker)
 * [Children](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Children)
-* [The Concrete model base class - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class)
+* [Model Base Classes - UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Model-Base-Classes)
 
 ### Supported Third Party Packages
 * [Nested Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Nested-Content)
