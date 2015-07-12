@@ -11,7 +11,7 @@ Most of the extension methods provided are overloads for existing methods on the
 	Attempt<Umbraco.Core.Publishing.PublishStatus> SaveAndPublishWithStatus<T>(T model, int userId = 0, bool raiseEvents = true)
 	void Delete<T>(T model, int userId = 0)
 
-Both the Save and SaveAndPublishWithStatus methods will create a content item for you if the model passed does represent an existing content item. 
+*Both the Save and SaveAndPublishWithStatus methods will create a content item for you if the model passed does not represent an existing content item.*
 
 There is one entirely new method that allows the properties from a Concrete Model to be mapped to an IContent object: 
 	void MapModelToIContent<T>(T model, IContent content)
