@@ -1,4 +1,4 @@
-In order to Create, Update or Delete Content in Umbraco Concrete adds some generic extension methods to the ContentService that work with Concrete Models. You will need to add the following using statement in order to access them:
+In order to Create, Update or Delete Content in Umbraco, Concrete adds some generic extension methods to the ContentService that work with Concrete Models. You will need to add the following using statement in order to access them:
 
 	using ConcreteContentTypes.Core.Extensions;
 
