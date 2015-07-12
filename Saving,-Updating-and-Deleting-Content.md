@@ -14,6 +14,7 @@ Most of the extension methods provided are overloads for existing methods on the
 *Both the Save and SaveAndPublishWithStatus methods will create a content item for you if the model passed does not represent an existing content item.*
 
 There is one entirely new method that allows the properties from a Concrete Model to be mapped to an IContent object: 
+
 	void MapModelToIContent<T>(T model, IContent content)
 
 This will call the IContent object's SetValue method for all basic clr type properties on the model (int, string, DateTime etc). Currently only persisting of basic clr types is supported, complex types will be ignored. This method is provided in case you want to set more than the basic clr properties as all the other methods don't provide direct access to the IContent object.
