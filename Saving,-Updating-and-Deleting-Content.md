@@ -30,6 +30,7 @@ The BlogPost view calls a SurfaceController that renders a partial view containi
 Here the Model property is a BlogPost object, we pass this to the RenderSubmitCommentForm method on the BlogPostController. 
 
 **BlogPostController.cs**
+
 	[ChildActionOnly]
 	public ActionResult RenderSubmitCommentForm(BlogPost blogPost)
 	{
