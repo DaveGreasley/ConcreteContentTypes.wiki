@@ -1,4 +1,4 @@
-If use the Grid for your content editing then Concrete will create a property on your models of type GridContent. This is a helper class I have written that provides easy access to the Grid helper methods.
+If use the Grid for your content editing then Concrete will create a property on your models of type GridContent. This is a class I have written that provides easy access to the Grid helper methods.
 
 There are a number of ways to use the Grid in templates with Concrete:
 
