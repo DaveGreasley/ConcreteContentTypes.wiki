@@ -4,7 +4,7 @@ In order to use Concrete Models easily in your Razor Views you can inherit from 
 
 This will then give you a strongly typed Model property of type BlogPostRepository.
 
-_The type argument must be a class that inherits from the Concrete [UmbracoContent](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/UmbracoContent-class) class._
+_The type argument must be a class that inherits from the Concrete IConcreteContent interface._
 
 As the Model property has been replaced by our strongly typed model there is a new RenderModel property which gives access to the underlying Umbraco RenderModel. 
 
