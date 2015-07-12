@@ -1,4 +1,4 @@
-Multi Node Tree Pickers are one of the most popular and powerful property types available in Umbraco. In Concrete we will look at how each Mutli Node Tree Picker has been defined in Umbraco and create properties accordingly. Wherever possible we will  There are 4 possibly ways your Multi Node Tree Picker will be defined in the your Concrete Model.
+Multi Node Tree Pickers are one of the most popular and powerful property types available in Umbraco. In Concrete we will look at how each Mutli Node Tree Picker has been defined in Umbraco and create properties accordingly. Wherever possible we will work out the correct type for the property. There are 4 possibly ways your Multi Node Tree Picker will be defined in the your Concrete Model.
 
 The properties created will always be lazy loaded so the objects referenced aren't created unless the property is accessed.
 
