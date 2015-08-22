@@ -10,7 +10,7 @@ Umbraco allows you to specify a controller that will be used to render certain C
 
 This controller will handle any requests to nodes which have the 'Everything' Content Type, which is picked up from the name of the class 'EverythingController' (ignoring the Controller part, although this is required in order to comply with Mvc convention). 
 
-Here I have created a generic ConcreteRenderModel class which takes a type property of a Concrete model. This can be used as the input parameter on the Index method and will automatically create an instance of your Concrete model. 
+Concrete provides a generic ConcreteRenderModel class which takes a type parameter of a Concrete model. This can be used as the input parameter on the Index method and will automatically create an instance of your Concrete model. 
 
 In the view you can use the [ConcreteViewPage](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Razor-Views) as normal:
 
