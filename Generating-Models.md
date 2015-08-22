@@ -1,8 +1,8 @@
 Once Concrete is [installed](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation) in order to generate your models you simply need to save a Content Type or Media Type in the back office.
 
-Due to the complex relationship between Content Types all model classes will be regenerated when you save any Content Type. When saving Media Types both Content and Media Type models will be regenerated.
+Due to the complex relationship between Content Types all model classes will be regenerated when you save any Content Type or Media Type.
 
-C# classes will be written for ALL Content Types, there is currently no way of specifying particular types to be ignored. 
+C# classes will be written for ALL Content Types and Media Types defined in Umbraco. There is currently no way of specifying particular types to be ignored. 
 
 The C# files will be created in the directory specified in the [ConcreteContentTypes.config](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration) file.
 
