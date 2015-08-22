@@ -18,6 +18,6 @@ The file has 2 sections, ConcreteSettings and ConcreteCSharpWriterSettings. We o
 * **CSharpOutputFolder:** This is the folder where C# files will be created. This is relative to web site root. You can use "..\\..\Somewhere else" as the value, for example, in order to navigate the folder structure. There will be 2 further folders created in here Content and Media which will hold the generated C# files for Content Types and Media Types respectively.
 
 _Note: the user running the web server must have write access to this folder._
-* **Namespace:** This is the namespace that the generated models will be placed in. Within this namespace models will be placed in <namespace>.Content or <namespace>.Media.
+* **Namespace:** This is the namespace that the generated models will be placed in. Within this namespace models will be placed in \<namespace\>.Content or \<namespace\>.Media.
 
 These are the main properties that need setting correctly before use. Everything else can be ignored to start with.
