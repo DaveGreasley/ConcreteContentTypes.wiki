@@ -27,7 +27,6 @@ If you clone the repository you will find the source code and an example site:
 **Admin Username: admin, Password: password**
 
 ### Getting started
-* [Installation](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Installation)
 * [Basic Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration)
 * [Generating models](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Generating-Models)
 
