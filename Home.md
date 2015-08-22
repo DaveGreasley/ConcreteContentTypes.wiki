@@ -56,7 +56,5 @@ If you clone the repository you will find the source code and an example site:
 * [RJP Multi Url Picker](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/RJP-Multi-Url-Picker)
 * [More!](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/More-Third-Party-Package-Support)
 
-### Inner workings and Extending Concrete
-* [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
-* Adding new property editors to Concrete
-* Changing how concrete writes a property editor.
+### Advanced Stuff
+* [Advanced Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
