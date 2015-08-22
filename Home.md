@@ -7,6 +7,7 @@ The models will attempt to strongly type properties wherever possible and suppor
 The models are generated using T4 templates, but do not require a Visual Studio plugin. Simply install the Package, save any Content or Media Type and the C# files will be created. 
 
 Please read the Getting Started section below, specifically the [Basic Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Basic-Configuration) page. There isn't much to set up but this will make your life easier!
+
 ---------------
 
 ### Installation
