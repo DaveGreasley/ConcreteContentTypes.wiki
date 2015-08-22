@@ -54,4 +54,4 @@ If you clone the repository you will find the source code and an example site:
 * [More!](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/More-Third-Party-Package-Support)
 
 ### Advanced Stuff
-* [Advanced Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
+* [Advanced Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Advanced-Configuration)
