@@ -2,7 +2,7 @@ Concrete has 2 main parts to the ConcreteContentTypes.config file. The first is 
 
 The second part is the ConcreteCSharpWriterSettings:
 
-Basically Concrete has a series of 'CSharpWriters' which do the actual writing of our C#. Each CSharpWriter will work with one or more Property Editors. The above configuration is used by Concrete to determine what CSharpWriters it has available and which Property Editors each one will be used for. 
+Basically Concrete has a series of 'CSharpWriters' which do the actual writing of our C#. Each CSharpWriter will work with one or more Property Editors. This section of the config file tells Concrete what CSharpWriters it has and what Property Editors they are used for. 
 
 Each \<CSWriter\> element must specify a single attribute of 'type' which is the fully qualified type name of the CSharpWriter and assembly it is located in:
 
