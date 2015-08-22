@@ -15,3 +15,6 @@ Concrete generates the classes with the NodeTypeAlias attribute and all properti
 
     var index = new Index<BlogComment>();
     IEnumerable<BlogComment> results = index.Where(c => c.FullName.ContainsAny("bill", "ben")).ToList();
+
+### Installation
+Currently if you want to use the LINQ to examine addon you'll need to pull the source down and build it yourself. I will produce a separate nuget package for the addon shortly.
