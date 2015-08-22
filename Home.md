@@ -49,7 +49,7 @@ If you clone the repository you will find the source code and an example site:
 * [Model Base Classes](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Model-Base-Classes)
 
 ### Supported Third Party Packages
-* [Nested Content](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Nested-Content)
+* [Third Party Package Support](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Third-Party-Package-Support)
 
 ### Inner workings and Extending Concrete
 * [Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
