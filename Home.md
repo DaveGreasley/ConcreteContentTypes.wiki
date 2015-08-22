@@ -55,3 +55,4 @@ If you clone the repository you will find the source code and an example site:
 
 ### Advanced Stuff
 * [Advanced Configuration](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Advanced-Configuration)
+* [Creating a CSharpWriter](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Creating-a-CSharpWriter)
