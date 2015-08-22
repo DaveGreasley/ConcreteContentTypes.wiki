@@ -1,6 +1,6 @@
 ConcreteContentTypes is a package for the Umbraco CMS that will generate strongly typed models based on Content Types and Media Types.
 
-The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel or PublishedContentModel classes, they are simply wrappers around an IPublishedContent.
+The models are designed to be used for all CRUD operations and in all contexts: Views, SurfaceControllers, RenderMvcControllers and UmbracoApiControllers. As such they do not inherit from the Umbraco RenderModel or PublishedContentModel classes, they are simply wrappers around an IPublishedContent.
 
 The models will attempt to strongly type properties wherever possible and support all standard Umbraco Property Editors. Future updates to the package are planned to include support for other third party property editors. Requests for such updates can be made on the [issue tracker](https://github.com/DaveGreasley/ConcreteContentTypes/issues).
 
