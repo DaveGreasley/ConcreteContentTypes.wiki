@@ -6,7 +6,7 @@ Basically Concrete has a series of 'CSharpWriters' which do the actual writing o
 
 Each \<CSWriter\> element must specify a single attribute of 'type' which is the fully qualified type name of the CSharpWriter and assembly it is located in:
 
-	\<CSWriter type="Fully.Qualified.Type.Name, Assembly"\>
+	<CSWriter type="Fully.Qualified.Type.Name, Assembly">
 
 Each \<CSWriter\> element has a single child element of \<SupportedTypes\>. This then has a collection of \<Type\> child elements. These are used to list the PropertyEditors that this CSharpWriter will be used for. 
 
