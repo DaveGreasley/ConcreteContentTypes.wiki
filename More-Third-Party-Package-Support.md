@@ -17,3 +17,7 @@ In the ConcreteContentTypes.config file there is a 'ConcreteCSharpWriterSettings
 	<Type alias="AngularGoogleMaps" />
 
 All that is needed is to add the PropertyEditorAlias like this and Concrete will start generating properties in the Models for these property editors. 
+
+New Property Editors should be added directly below the above lines and before the next \</SupportedTypes\>. 
+
+[Read more about this section of the configuration file.](https://github.com/DaveGreasley/ConcreteContentTypes/wiki/Configuration)
